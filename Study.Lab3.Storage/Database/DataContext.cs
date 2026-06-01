@@ -20,6 +20,7 @@ using Study.Lab3.Storage.Models.Sweets;
 using Study.Lab3.Storage.Models.TravelAgency;
 using Study.Lab3.Storage.Models.University;
 using Study.Lab3.Storage.Models.Dormitory;
+using Study.Lab3.Storage.Models.VegetableWarehouse;
 using Customer = Study.Lab3.Storage.Models.Cinema.Customer;
 using ShelterCustomer = Study.Lab3.Storage.Models.Shelter.Customer;
 
@@ -657,6 +658,15 @@ public class DataContext : DbContext
     /// Жильцы общежитий
     /// </summary>
     public virtual DbSet<DormitoryResident> DormitoryResidents { get; set; }
+
+    #endregion
+    #region VegetableWarehouse
+
+    public virtual DbSet<VegetableProduct> VegetableProducts { get; set; }
+
+    public virtual DbSet<VegetableSupplier> VegetableSuppliers { get; set; }
+
+    public virtual DbSet<WarehouseWorker> WarehouseWorkers { get; set; }
 
     #endregion
 }
